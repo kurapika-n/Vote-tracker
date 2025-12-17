@@ -1,0 +1,10 @@
+{
+  "contexts": {
+    "guild-YOUR_GUILD_ID-channel-YOUR_CHANNEL_ID": {
+      "watchEveryone": true,
+      "addresses": {
+        "0x1234567890123456789012345678901234567890": "ExampleUser"
+      }
+    }
+  }
+}

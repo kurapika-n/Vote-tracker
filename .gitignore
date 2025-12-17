@@ -1,0 +1,10 @@
+node_modules/
+.env
+watchlist.json
+lastVotes.json
+voteStats.json
+loglist.json
+decodedMarkets.json
+cache/
+.DS_Store
+*.log
